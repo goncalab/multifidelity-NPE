@@ -167,10 +167,23 @@ The script will also print the location where the figure is saved, which regener
 ![MF-NPE benchmark](plot_figures/readme_addons/benchmark_readme.png)
 
 
-
 # Adding new experiments
 - add the simulator as a class in `simulator/task N`
 - add `get_task_name` and settings to `simulator/setup_for_tasks.py`
 - add `get_task_name` to `utils/task_setup.py > load_task_setup()`
 - add `simulator` and `theta_dim `to `eval.py` 
 - add default dimensions and default number of xen to `train.py`
+
+# Citation
+
+If you use this work, please cite:
+
+```bibtex
+@inproceedings{krouglova2026multifidelity,
+  title     = {Multifidelity Simulation-based Inference for Computationally Expensive Simulators},
+  author    = {Anastasia N. Krouglova and Hayden R. Johnson and Basile Confavreux and Michael Deistler and Pedro J. Goncalves},
+  booktitle = {The Fourteenth International Conference on Learning Representations},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=bj0dcKp9t6}
+}
+```
